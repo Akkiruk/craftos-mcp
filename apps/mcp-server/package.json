@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "@craftos-mcp/protocol": "0.0.0",
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "zod": "4.6.7",
     "@craftos-mcp/rawterm": "0.0.0",
     "@craftos-mcp/runner": "0.0.0"
